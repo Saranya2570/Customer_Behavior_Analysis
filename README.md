@@ -137,4 +137,4 @@ Data-Analytics-Project/
 **Your Name**
 
 * 💼 LinkedIn: *www.linkedin.com/in/*
-* 🐙 GitHub: *Your GitHub Profile*
+* 🐙 GitHub: *https://github.com/Saranya2570*
