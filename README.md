@@ -134,7 +134,5 @@ Data-Analytics-Project/
 
 ## 👨‍💻 Author
 
-**Your Name**
-
 * 💼 LinkedIn: *www.linkedin.com/in/*
 * 🐙 GitHub: *https://github.com/Saranya2570*
